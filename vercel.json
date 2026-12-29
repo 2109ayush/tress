@@ -1,6 +1,7 @@
 {
   "services": [
     {
+      "name": "frontend",
       "root": "frontend",
       "framework": "vite",
       "buildCommand": "npm install && npm run build",
